@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     stt_max_bytes: int = 2 * 1024 * 1024      
     # 루미 동행 통화 (Realtime · 브라우저가 WebRTC 로 OpenAI 에 직접 연결 · 우리는 임시 키만 발급)
     realtime_model: str = "gpt-realtime-2.1-mini"
-    realtime_voice: str = "marin"
+    realtime_voice: str = "cedar"
     realtime_key_seconds: int = 60      # 임시 키는 연결을 시작할 때만 쓰임 (통화 길이와 무관)
     realtime_timeout: float = 5.0
     ai_internal_key: str = "local-dev-key"
